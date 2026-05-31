@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=1.4
+alembic
+psycopg2-binary
+bcrypt
+python-jose
+pydantic
+python-dotenv
